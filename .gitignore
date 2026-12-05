@@ -1,0 +1,23 @@
+# Compiled server
+/library_server
+/library_server.exe
+
+# Mutable local library state
+/data/library_books.db
+/data/students.db
+/data/loan_history.db
+/data/issue_requests.db
+/data/custom_racks.db
+/data/demo_data_seeded.flag
+
+# Local secrets and deployment files
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
