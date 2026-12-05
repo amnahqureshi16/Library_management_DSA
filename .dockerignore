@@ -1,0 +1,13 @@
+.git
+.vercel
+.vscode
+library_server
+library_server.exe
+*.log
+
+/data/library_books.db
+/data/students.db
+/data/loan_history.db
+/data/issue_requests.db
+/data/custom_racks.db
+/data/demo_data_seeded.flag
